@@ -5,7 +5,7 @@ const path = require("path");
 const { MongoClient } = require("mongodb");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // MongoDB information
 
