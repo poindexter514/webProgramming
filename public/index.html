@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stock Ticker Search</title>
+</head>
+<body>
+
+    <h1>Stock Search</h1>
+
+    <form action="/process" method="GET">
+
+        <label>Enter Company Name or Ticker:</label>
+        <input type="text" name="searchTerm" required>
+
+        <br><br>
+
+        <input type="radio" id="ticker" name="searchType" value="ticker" checked>
+        <label for="ticker">Ticker Symbol</label>
+
+        <input type="radio" id="company" name="searchType" value="company">
+        <label for="company">Company Name</label>
+
+        <br><br>
+
+        <input type="submit" value="Search">
+
+    </form>
+
+</body>
+</html>
