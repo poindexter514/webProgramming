@@ -1,3 +1,5 @@
+require('dotenv').config();
+
 const express = require("express");
 const path = require("path");
 const { MongoClient } = require("mongodb");
@@ -7,9 +9,8 @@ const PORT = 3000;
 
 // MongoDB information
 
-const uri =
-  "mongodb+srv://tamirpoindexter_db_user:Grapebucotemy67@cluster0.tag0hsz.mongodb.net/";
-const dbName = "Stock";
+const uri = process.env.MONGODB_URI;
+const dbName = process.env.DB_NAME;
 
 app.use(express.static("public"));
 
